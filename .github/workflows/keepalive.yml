@@ -1,0 +1,25 @@
+name: Keep API awake
+
+# Render's free plan sleeps after 15 minutes without traffic, and waking takes about a minute,
+# which can time out an MCP client. This pings /health every 10 minutes. One always-on free
+# service uses ~744 of Render's 750 free instance hours a month.
+# Set the repo variable TWIGGY_API_URL (Settings > Secrets and variables > Actions > Variables).
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Ping /health
+        env:
+          API: ${{ vars.TWIGGY_API_URL }}
+        run: |
+          if [ -z "$API" ]; then echo "TWIGGY_API_URL not set yet; skipping"; exit 0; fi
+          curl -fsS --retry 3 --retry-delay 20 --max-time 90 "$API/health"

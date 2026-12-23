@@ -1,0 +1,24 @@
+# Render Blueprint for the Twiggy Commerce API + MCP server.
+# New > Blueprint > pick this repo. You'll be asked for DATABASE_URL (Neon connection string).
+services:
+  - type: web
+    name: twiggy-api
+    runtime: python
+    rootDir: apps/api
+    plan: free               # sleeps after 15 min idle; .github/workflows/keepalive.yml pings /health every 10 min
+    region: singapore        # closest Render region to India
+    buildCommand: pip install uv && uv sync --frozen --no-dev
+    # Seeding is idempotent and takes one query when the catalogue is already loaded.
+    startCommand: uv run python -m twiggy_api.seed && uv run uvicorn twiggy_api.main:app --host 0.0.0.0 --port $PORT --proxy-headers
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SIM_SPEED
+        value: "10"
+      - key: ENFORCE_OPENING_HOURS
+        value: "false"

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Curry-leaf green for the frame, turmeric orange for the one thing to press. Text pairs are 4.5:1 or better. */
+:root {
+  --page: #ffffff;
+  --panel: #f0f3ee;
+  --raised: #ffffff;
+  --line: #d3dbd2;
+  --ink: #16211b;
+  --muted: #526058;
+  --leaf: #12372a;
+  --on-leaf: #eaf3ec;
+  --brand: #ff7a1a;
+  --brand-hover: #f56a05;
+  --on-brand: #1f0e00;
+  --brand-text: #b13f06;
+  --danger: #b42318;
+  --danger-soft: #fdecea;
+  --ok: #1c6b3a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0e1411;
+    --panel: #151d18;
+    --raised: #1c2620;
+    --line: #2f3b33;
+    --ink: #e8efe9;
+    --muted: #a0aea4;
+    --leaf: #12372a;
+    --on-leaf: #eaf3ec;
+    --brand: #ff8a33;
+    --brand-hover: #ff9c52;
+    --on-brand: #1f0e00;
+    --brand-text: #ffa565;
+    --danger: #ff9b90;
+    --danger-soft: #3a1b18;
+    --ok: #7fd39c;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-leaf: var(--leaf);
+  --color-on-leaf: var(--on-leaf);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-on-brand: var(--on-brand);
+  --color-brand-text: var(--brand-text);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-ok: var(--ok);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-bricolage);
+}
+
+@layer base {
+  html { color-scheme: light dark; }
+  body { background: var(--page); color: var(--ink); font-family: var(--font-geist-sans), system-ui, sans-serif; }
+  h1, h2, h3 { font-family: var(--font-bricolage), var(--font-geist-sans), sans-serif; text-wrap: balance; }
+  button, summary, select { cursor: pointer; touch-action: manipulation; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--brand-text); outline-offset: 2px; }
+}
+
+/* The cart is a kitchen order ticket, torn along the bottom. */
+.ticket {
+  padding-bottom: 1.75rem;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 14px 100%;
+}
+
+.chat-text { line-height: 1.6; overflow-wrap: anywhere; }
+.chat-text > * + * { margin-top: 0.6rem; }
+/* Keep the single line breaks Genie writes; markdown would fold them into one line. */
+.chat-text p, .chat-text li:not(:has(> p)) { white-space: pre-line; }
+.chat-text br { display: none; }
+.chat-text ul { list-style: disc; padding-left: 1.25rem; }
+.chat-text ol { list-style: decimal; padding-left: 1.25rem; }
+.chat-text li + li { margin-top: 0.2rem; }
+.chat-text li::marker { color: var(--brand-text); }
+.chat-text code { font-family: var(--font-geist-mono), monospace; font-size: 0.85em; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

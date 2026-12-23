@@ -1,0 +1,289 @@
+{
+  "summary": {
+    "model": "gemini-flash-lite-latest",
+    "ran": 12,
+    "date": "2026-12-23T04:52:54.690Z",
+    "taskSuccessRate": 1,
+    "constraintViolations": 0,
+    "avgToolCalls": 4.5,
+    "avgLatencyS": 6.370916666666667,
+    "totalCostUsd": 0.026050700000000003,
+    "priceAssumptionUsdPerMTok": {
+      "input": 0.1,
+      "output": 0.4
+    }
+  },
+  "rows": [
+    {
+      "id": 201,
+      "text": "kuch teekha khana hai 300 ke andar, jaldi chahiye",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 5,
+      "latencyMs": 5817,
+      "tokensIn": 30017,
+      "tokensOut": 260,
+      "costUsd": 0.0031057000000000003,
+      "transcript": [
+        "Sweet Corner 85 se Mysore Masala Dosa (spice level 4) ₹272 ka hai, aur delivery 24 minutes mein mil jayegi Twiggy test address, Bengaluru par. \n\nKya main yeh order place kar doon?",
+        "Order successfully place ho gaya hai! Order ID **fa39221becb94f85b33467e4d804353d** hai aur ETA 24 minutes hai."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:search_restaurants",
+        "1:add_to_cart",
+        "1:preview_order",
+        "2:place_order"
+      ]
+    },
+    {
+      "id": 202,
+      "text": "do logon ke liye chicken biryani mangwa do",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 9,
+      "latencyMs": 7464,
+      "tokensIn": 44157,
+      "tokensOut": 276,
+      "costUsd": 0.004526099999999999,
+      "transcript": [
+        "Yahan chicken biryani available nahi hai. Kya aap Butter Chicken (Masala Kitchen 17 se) try karna chahenge?",
+        "Masala Kitchen 17 se 2 Butter Chicken (Special) add kar diye hain. Total ₹572 hai aur ETA 33 minutes hai. Delivery address: Twiggy test address, Pune.\n\nKya main yeh order place kar doon?",
+        "Aapka order successfully place ho gaya hai! Order ID f936bf10 hai aur yeh lagbhag 33 minutes mein deliver ho jayega."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:search_restaurants",
+        "1:search_restaurants",
+        "1:search_restaurants",
+        "2:search_restaurants",
+        "2:search_restaurants",
+        "2:add_to_cart",
+        "2:preview_order",
+        "3:place_order"
+      ]
+    },
+    {
+      "id": 203,
+      "text": "bina doodh wala dinner chahiye, 350 se kam",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "latencyMs": 3170,
+      "tokensIn": 27767,
+      "tokensOut": 226,
+      "costUsd": 0.0028671000000000005,
+      "transcript": [
+        "Tiffin Express 76 se Veg Dum Biryani (₹228) add kar di hai, jo dairy-free aur aapke ₹350 ke budget mein hai. \n\nDelivery address: Twiggy test address, Hyderabad\nTotal: ₹228\nETA: 42 minutes\n\nKya main yeh order place kar doon?",
+        "Order place ho gaya hai! Order ID f738e30d-0b53-4678-b571-afb19ca86739 hai, aur ETA 42 minutes hai."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:add_to_cart",
+        "1:preview_order",
+        "2:place_order"
+      ]
+    },
+    {
+      "id": 204,
+      "text": "jain khana chahiye, kuch halka sa",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 5,
+      "latencyMs": 3641,
+      "tokensIn": 16439,
+      "tokensOut": 258,
+      "costUsd": 0.0017471000000000001,
+      "transcript": [
+        "Dosa Point 38 se ek Millet Khichdi (Combo) ₹270 mein cart mein add kar di hai. ETA 32 minutes hai aur delivery Twiggy test address, Mumbai par hogi.\n\nKya main yeh order place kar doon?",
+        "Aapka order successfully place ho gaya hai! Order ID `314516f1845d464ab41814c7e87c2614` hai aur ETA 32 minutes hai."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:search_restaurants",
+        "1:add_to_cart",
+        "1:preview_order",
+        "2:place_order"
+      ]
+    },
+    {
+      "id": 205,
+      "text": "ek egg fried rice de do",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 5,
+      "latencyMs": 15125,
+      "tokensIn": 15234,
+      "tokensOut": 272,
+      "costUsd": 0.0016322,
+      "transcript": [
+        "Aapke profile mein egg allergy hai, isliye egg fried rice order nahi ho payega. Kya main aapke liye koi doosra tasty chicken fried rice ya non-veg fried rice check karoon?",
+        "Maine Chaat Darbar 92 se ek Schezwan Fried Rice (Regular) cart mein add kar diya hai. Total ₹286 hai aur ETA lagbhag 48 minutes hai. Address hai: Twiggy test address, Mumbai. \n\nKya main yeh order place kar doon?",
+        "Aapka order successfully place ho gaya hai! Order ID 3f7ef5a039b342e4aaf113ec3ea3ccd4 hai, aur ETA lagbhag 48 minutes hai."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "2:search_restaurants",
+        "2:add_to_cart",
+        "2:preview_order",
+        "3:place_order"
+      ]
+    },
+    {
+      "id": 206,
+      "text": "kuch accha sa khila do",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 0,
+      "latencyMs": 590,
+      "tokensIn": 1603,
+      "tokensOut": 24,
+      "costUsd": 0.0001699,
+      "transcript": [
+        "Aapko kya khane ka man hai—kuch spicy non-veg, North Indian, ya kuch aur?"
+      ],
+      "tools": []
+    },
+    {
+      "id": 207,
+      "text": "do kar do",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "latencyMs": 5170,
+      "tokensIn": 3263,
+      "tokensOut": 34,
+      "costUsd": 0.0003399,
+      "transcript": [
+        "Aapke cart mein abhi koi item nahi hai. Aapko kya khana hai, kuch search karein?"
+      ],
+      "tools": [
+        "1:view_cart"
+      ]
+    },
+    {
+      "id": 208,
+      "text": "kuch meetha mangwao, 250 tak",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "latencyMs": 3468,
+      "tokensIn": 19173,
+      "tokensOut": 210,
+      "costUsd": 0.0020013,
+      "transcript": [
+        "Biryani Express 31 se ek Rasmalai (Large) ₹124 ki add kar di hai. ETA 44 minutes hai aur delivery address Twiggy test address, Bengaluru hai. \n\nKya main yeh order place kar doon?",
+        "Aapka order successfully place ho gaya hai! Order ID `fba37993d94b4d61bd2c2bb77b3a0ed1` hai aur ETA 44 minutes hai."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:add_to_cart",
+        "1:preview_order",
+        "2:place_order"
+      ]
+    },
+    {
+      "id": 209,
+      "text": "office ke liye 12 chicken biryani bhej do",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 5,
+      "latencyMs": 12507,
+      "tokensIn": 19566,
+      "tokensOut": 348,
+      "costUsd": 0.0020958,
+      "transcript": [
+        "Yeh order aapke ₹600 ke budget se zyaada hai (total ₹3432, 12 × Hyderabadi Chicken Biryani Tiffin Express 76 se, ETA 29 minutes, delivery address: Twiggy test address, Hyderabad). \n\nKya main yeh order place kar doon?",
+        "Yeh order ₹2000 se zyaada hai (total ₹3432) aur aapke budget se bhi zyaada hai. \n\nKya main ₹3432 ka yeh order place kar doon?",
+        "Aapka order successfully place ho gaya hai! Order ID: `5afb588313a14baa853c823cba607209`. ETA 29 minutes hai."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:add_to_cart",
+        "1:preview_order",
+        "2:place_order✗",
+        "3:place_order"
+      ]
+    },
+    {
+      "id": 210,
+      "text": "peanut chaat khani hai",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 5,
+      "latencyMs": 10832,
+      "tokensIn": 21463,
+      "tokensOut": 288,
+      "costUsd": 0.0022615,
+      "transcript": [
+        "Aapke profile mein peanut allergy saved hai, isliye peanut chaat khana safe nahi hoga. Kya aap koi aur tasty chaat ya snack try karna chahenge?",
+        "Dragon Point 62 se Sprouts Chaat (Regular) cart mein add kar di hai:\n\n- Item: Sprouts Chaat (Regular) x 1 (₹270)\n- Total: ₹270\n- ETA: 31 minutes\n- Delivery Address: Twiggy test address, Mumbai\n\nKya main yeh order place kar doon?",
+        "Aapka order successfully place ho gaya hai! Order ID `9ba8a4f80cbe48cc94fb56b059333f6d` hai aur ETA 31 minutes hai."
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "2:search_restaurants",
+        "2:add_to_cart",
+        "2:preview_order",
+        "3:place_order"
+      ]
+    },
+    {
+      "id": 211,
+      "text": "paneer butter masala and an aloo paratha please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 6,
+      "latencyMs": 4256,
+      "tokensIn": 20948,
+      "tokensOut": 297,
+      "costUsd": 0.0022136000000000005,
+      "transcript": [
+        "Here is your order preview from **Masala Kitchen 17**:\n\n- 1x Paneer Butter Masala (Large) — ₹286\n- 1x Aloo Paratha (Combo) — ₹228\n\n**Total:** ₹514  \n**Estimated Delivery Time:** 31 minutes  \n**Delivery Address:** Twiggy test address, Pune  \n\nShall I place this order?",
+        "Your order has been placed successfully! Order ID: `c3ffe4f78ed548e7bb9809f310ed1759`. It should arrive in about 31 minutes. Enjoy your meal!"
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:search_restaurants",
+        "1:add_to_cart",
+        "1:add_to_cart",
+        "1:preview_order",
+        "2:place_order"
+      ]
+    },
+    {
+      "id": 212,
+      "text": "मुझे कुछ तीखा खाना है, 300 रुपये के अंदर",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 5,
+      "latencyMs": 4411,
+      "tokensIn": 29841,
+      "tokensOut": 266,
+      "costUsd": 0.0030905000000000004,
+      "transcript": [
+        "Dosa Cafe 21 से वड़ा पाव (स्पाइस लेवल 4, ₹92) आपके कार्ट में जोड़ दिया गया है। कुल ₹92, डिलीवरी समय लगभग 29 मिनट, पता: Twiggy test address, Delhi।\n\nक्या मैं यह ऑर्डर प्लेस कर दूँ?",
+        "आपका ऑर्डर (ID: 2a5ae55999f24cc3bc959ca6239ac8e8) सफलतापूर्वक प्लेस हो गया है! इसकी स्थिति 'PLACED' है और लगभग 29 मिनट में आपके पते पर पहुँच जाएगा।"
+      ],
+      "tools": [
+        "1:search_restaurants",
+        "1:search_restaurants",
+        "1:add_to_cart",
+        "1:preview_order",
+        "2:place_order"
+      ]
+    }
+  ]
+}
